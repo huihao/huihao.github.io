@@ -158,7 +158,7 @@ The opening prompt has one job: make the agent restate what it read, so wrong re
 
 A full spec-driven context reset takes five steps: a fresh context writes the requirements; a fresh context writes the analysis and design (modules, interfaces, risks, verification plan); a fresh context breaks the work into task files; a fresh context implements exactly one task file; the experience or the blocker gets written back.<sup>37</sup>
 
-The two-file version is cheaper: AGENTS.md / CLAUDE.md hold permanent rules, HANDOVER.md holds "where we are now", and each handoff overwrites the last. The opening prompt for a new session is "don't act yet; read AGENTS.md, MEMORY.md, HANDOVER.md in order, then tell me the project goal, the current progress and the first next action".<sup>31</sup>
+The two-file version is cheaper: AGENTS.md / CLAUDE.md hold the rules that stay valid, HANDOVER.md holds "where we are now", and each handoff overwrites the last. The opening prompt for a new session is "don't act yet; read AGENTS.md, MEMORY.md, HANDOVER.md in order, then tell me the project goal, the current progress and the first next action".<sup>31</sup>
 
 One more thing to repeat when you switch windows: task-level constraints have to be restated, while AGENTS.md only carries project-level rules.<sup>32</sup>
 

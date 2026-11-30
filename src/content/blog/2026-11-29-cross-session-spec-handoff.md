@@ -157,7 +157,7 @@ Claude Code 的 auto memory 每次只加载 MEMORY.md 前 200 行或 25KB，晋�
 
 一次完整的规格驱动上下文重置分五步：新上下文写需求；新上下文写分析与设计（模块、接口、风险、验证计划）；新上下文拆任务文件；新上下文只实现一个任务文件；把经验或阻塞写回去。<sup>37</sup>
 
-双文件系统的版本更省事：AGENTS.md / CLAUDE.md 放永久规则，HANDOVER.md 放"现在进行到哪"，每条交接覆盖上一条。新会话的开场提示词是"先别动手，依次读 AGENTS.md、MEMORY.md、HANDOVER.md，然后告诉我项目目标、当前进度、下一步第一个动作"。<sup>31</sup>
+双文件系统的版本更省事：AGENTS.md / CLAUDE.md 放长期有效的规则，HANDOVER.md 放"现在进行到哪"，每条交接覆盖上一条。新会话的开场提示词是"先别动手，依次读 AGENTS.md、MEMORY.md、HANDOVER.md，然后告诉我项目目标、当前进度、下一步第一个动作"。<sup>31</sup>
 
 换窗口还有一条容易漏的：任务级的约束要重述一遍，AGENTS.md 里只装项目级的规范。<sup>32</sup>
 
