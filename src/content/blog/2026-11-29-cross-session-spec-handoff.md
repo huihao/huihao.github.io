@@ -287,7 +287,7 @@ Claude Code 的 auto memory 每次只加载 MEMORY.md 前 200 行或 25KB，晋�
 | 规格与文档 | 需求写成什么形态 | 决策和状态分家了吗 |
 | agent 本体 | 会话在哪跑、状态往哪落 | 它自己写不写记忆文件 |
 
-记忆层的项目最近很密集。按 2026 年 11 月 26 日的仓库快照，能同时满足"star 数进入主流区间"和"近 60 天有提交"的有几十个。挑选的时候看机制：[claude-mem](https://github.com/thedotmack/claude-mem) 捕获会话里的工具调用与文件编辑，压缩后注入未来的会话；[mem0](https://github.com/mem0ai/mem0) 的抽取只增不覆盖，检索走语义、BM25 与实体三路融合。
+记忆层的可选方案已经不少，还在密集更新的几个，机制差别集中在几处：[claude-mem](https://github.com/thedotmack/claude-mem) 捕获会话里的工具调用与文件编辑，压缩后注入未来的会话；[mem0](https://github.com/mem0ai/mem0) 的抽取只增不覆盖，检索走语义、BM25 与实体三路融合。
 
 [OpenViking](https://github.com/volcengine/OpenViking) 把记忆、知识检索和技能统一成一套虚拟文件系统，每个目录自带摘要，agent 先扫摘要再决定读哪个文件；[graphiti](https://github.com/getzep/graphiti) 给事实边加有效期窗口，实体带演化摘要；[MemOS](https://github.com/MemTensor/MemOS) 提供 DeepSeek Harness 插件；[Hy-Memory](https://github.com/Tencent-Hunyuan/Hy-Memory) 配了一个专门的抽取模型。
 

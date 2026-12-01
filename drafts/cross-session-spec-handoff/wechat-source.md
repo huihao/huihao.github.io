@@ -213,7 +213,7 @@ spec 与 plan 的区别恰好落在这个位置上。plan 是一次性任务产�
 - 规格与文档：需求写成什么形态。先问决策和状态分家了没有
 - agent 本体：会话在哪跑、状态往哪落。先问它自己写不写记忆文件
 
-记忆层的项目最近很密集。按 2026 年 11 月 26 日的仓库快照，能同时满足"star 数进入主流区间"和"近 60 天有提交"的有几十个。挑选的时候看机制：claude-mem（github.com/thedotmack/claude-mem）捕获会话里的工具调用与文件编辑，压缩后注入未来的会话；mem0（github.com/mem0ai/mem0）的抽取只增不覆盖；OpenViking（github.com/volcengine/OpenViking）把记忆、知识检索和技能统一成一套虚拟文件系统；graphiti（github.com/getzep/graphiti）给事实边加有效期窗口。
+记忆层的可选方案已经不少，还在密集更新的几个，机制差别集中在几处：claude-mem（github.com/thedotmack/claude-mem）捕获会话里的工具调用与文件编辑，压缩后注入未来的会话；mem0（github.com/mem0ai/mem0）的抽取只增不覆盖；OpenViking（github.com/volcengine/OpenViking）把记忆、知识检索和技能统一成一套虚拟文件系统；graphiti（github.com/getzep/graphiti）给事实边加有效期窗口。
 
 规格层可以看 spec-kit（github.com/github/spec-kit）、OpenSpec（github.com/Fission-AI/OpenSpec）、BMAD-METHOD（github.com/bmad-code-org/BMAD-METHOD）。MCP 官方的 memory server（github.com/modelcontextprotocol/servers/tree/main/src/memory）可以当参照物。
 

@@ -288,7 +288,7 @@ There are plenty of tools and platforms for cross-session work, and picking one 
 | Specs and documents | What shape the requirement takes | Are decisions and state separated |
 | The agent itself | Where the session runs, where state lands | Does it write memory files at all |
 
-The memory-layer projects have been dense lately. Against the repository snapshot of 26 November 2026, dozens of projects satisfy both "stars in the mainstream range" and "commits in the last 60 days". Judge them by mechanism: [claude-mem](https://github.com/thedotmack/claude-mem) captures tool calls and file edits from a session and injects the compressed result into future sessions; [mem0](https://github.com/mem0ai/mem0) extracts additively rather than overwriting and fuses semantic, BM25 and entity retrieval.
+The memory layer already has plenty of options. Among the ones still shipping actively, the mechanisms differ in a few specific ways: [claude-mem](https://github.com/thedotmack/claude-mem) captures tool calls and file edits from a session and injects the compressed result into future sessions; [mem0](https://github.com/mem0ai/mem0) extracts additively rather than overwriting and fuses semantic, BM25 and entity retrieval.
 
 [OpenViking](https://github.com/volcengine/OpenViking) unifies memory, knowledge retrieval and skills into one virtual file system where every directory carries a generated summary, so an agent scans summaries before deciding which file to read; [graphiti](https://github.com/getzep/graphiti) gives fact edges validity windows and entities evolving summaries; [MemOS](https://github.com/MemTensor/MemOS) ships a DeepSeek Harness plugin; [Hy-Memory](https://github.com/Tencent-Hunyuan/Hy-Memory) pairs a dedicated extraction model with the store.
 

@@ -52,3 +52,10 @@ subprocess.run([sys.executable, "scripts/import-blog-post.py", str(TMP),
 
 converted = OUT.read_text(encoding="utf-8").split("---", 2)[2]
 print("raw 字符 %d（微信上限 20000）" % len(converted))
+
+# CTA 只能在转换之后追加，且放在末尾分隔线之前（AGENT.md 附录 B）
+full = OUT.read_text(encoding="utf-8").rstrip("\n")
+if "回复关键词" not in full:
+    full += "\n\n**回复关键词「交接」领取这份交接物模板（Markdown 版）。**\n\n---\n"
+    OUT.write_text(full, encoding="utf-8")
+    print("已追加 CTA")
