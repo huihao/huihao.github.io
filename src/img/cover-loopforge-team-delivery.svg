@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="570" height="144" viewBox="0 0 570 144" role="img" aria-label="把团队的交付方法变成 Agent 能跑的流程：节点、门禁与冻结的运行快照">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1016"/>
+      <stop offset="1" stop-color="#101c2c"/>
+    </linearGradient>
+    <linearGradient id="flow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#22d3ee" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#7c5cff" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="node" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="human" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7c5cff" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#7c5cff" stop-opacity="0.06"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="570" height="144" fill="url(#bg)"/>
+
+  <g stroke="#ffffff" stroke-opacity="0.05">
+    <path d="M0 44H570"/>
+    <path d="M0 100H570"/>
+  </g>
+
+  <!-- 流程连线 -->
+  <g stroke="url(#flow)" stroke-width="2" fill="none" stroke-linecap="round">
+    <path d="M96 66H154"/>
+    <path d="M210 66H268"/>
+    <path d="M324 66H382"/>
+    <path d="M438 66H496"/>
+  </g>
+  <g fill="none" stroke="#22d3ee" stroke-opacity="0.7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M148 61l6 5-6 5"/>
+    <path d="M262 61l6 5-6 5"/>
+    <path d="M376 61l6 5-6 5"/>
+    <path d="M490 61l6 5-6 5"/>
+  </g>
+
+  <!-- 角色节点 -->
+  <g fill="url(#node)" stroke="#22d3ee" stroke-opacity="0.5" stroke-width="1.1">
+    <rect x="40" y="46" width="56" height="40" rx="9"/>
+    <rect x="154" y="46" width="56" height="40" rx="9"/>
+    <rect x="268" y="46" width="56" height="40" rx="9"/>
+  </g>
+  <g fill="#22d3ee" fill-opacity="0.55">
+    <rect x="50" y="58" width="30" height="5" rx="2.5"/>
+    <rect x="50" y="69" width="22" height="4" rx="2"/>
+    <rect x="164" y="58" width="30" height="5" rx="2.5"/>
+    <rect x="164" y="69" width="22" height="4" rx="2"/>
+    <rect x="278" y="58" width="30" height="5" rx="2.5"/>
+    <rect x="278" y="69" width="22" height="4" rx="2"/>
+  </g>
+
+  <!-- 门禁菱形 -->
+  <g fill="#0b1016" stroke="#7c5cff" stroke-opacity="0.85" stroke-width="1.4">
+    <path d="M125 66l11-11 11 11-11 11z"/>
+  </g>
+  <g fill="none" stroke="#7c5cff" stroke-opacity="0.9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M130 66l3.5 3.5 6-7"/>
+  </g>
+
+  <!-- 人工关口节点 -->
+  <g fill="url(#human)" stroke="#7c5cff" stroke-opacity="0.6" stroke-width="1.1">
+    <rect x="382" y="46" width="56" height="40" rx="9"/>
+  </g>
+  <g fill="none" stroke="#c4b5fd" stroke-opacity="0.75" stroke-width="1.4" stroke-linecap="round">
+    <circle cx="410" cy="60" r="4.5"/>
+    <path d="M402 74c1.5-5 5-7 8-7s6.5 2 8 7"/>
+  </g>
+
+  <!-- 冻结的运行快照 -->
+  <g>
+    <rect x="496" y="40" width="46" height="52" rx="8" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.16"/>
+    <g fill="#ffffff" fill-opacity="0.34">
+      <rect x="504" y="50" width="26" height="4" rx="2"/>
+      <rect x="504" y="59" width="20" height="4" rx="2"/>
+      <rect x="504" y="68" width="24" height="4" rx="2"/>
+    </g>
+    <g fill="none" stroke="#22d3ee" stroke-opacity="0.85" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="509" y="75" width="15" height="11" rx="2.5"/>
+      <path d="M512 75v-3.5a4.5 4.5 0 019 0V75"/>
+    </g>
+  </g>
+
+  <g fill="#ffffff" fill-opacity="0.32" font-family="Helvetica,Arial,sans-serif" font-size="11">
+    <text x="40" y="112">role</text>
+    <text x="114" y="112">gate</text>
+    <text x="154" y="112">role</text>
+    <text x="268" y="112">role</text>
+    <text x="382" y="112">human</text>
+    <text x="496" y="112">frozen run</text>
+  </g>
+</svg>
